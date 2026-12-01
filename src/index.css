@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-navy-canvas: #294A63;
+  --color-navy-deep: #1E384D;
+  --color-navy-surface: #234157;
+  --color-navy-elevated: #315673;
+  --color-chalk: #F1F5F8;
+  --color-mist: #BDD0DF;
+}
+
+@layer base {
+  html {
+    background-color: #294A63;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #294A63;
+    color: #ffffff;
+  }
+
+  /* Optical compensation for crisp white typography on deep navy canvas */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid rgba(255, 255, 255, 0.9);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle editorial text legibility lift when floating across photo boundaries */
+.editorial-float-shadow {
+  text-shadow: 0 10px 36px rgba(17, 34, 48, 0.42);
+}
+
+/* Subtle architectural grain overlay for editorial finish */
+.editorial-hairline {
+  border-color: rgba(255, 255, 255, 0.18);
+}

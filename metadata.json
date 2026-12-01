@@ -1,0 +1,6 @@
+{
+  "name": "Cultre Boat",
+  "description": "A fashion and lifestyle creative agency specializing in PR, Design, and Social campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
